@@ -18,7 +18,7 @@ Desenvolvedora apaixonada por criar soluções modernas, eficientes e escalávei
 ## 🖱 Stack Tecnológica
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,git,php,mysql,mongo" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,git,php,mysql,mongo,nodejs" />
 </p>
 
 ---
