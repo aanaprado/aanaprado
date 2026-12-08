@@ -4,7 +4,7 @@
   <img src="https://readme-typing-svg.herokuapp.com/?lines=DESENVOLVEDORA+DE+SISTEMAS;Sempre+aprendendo+coisas+novas&font=Fira%20Code&color=FFB6C1&center=false&width=500&height=45">
 </p>
 
-Desenvolvedora apaixonada por criar soluções modernas, eficientes e escaláveis 
+Desenvolvedora apaixonada por criar soluções eficientes.
 
 ---
 
